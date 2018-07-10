@@ -5,7 +5,6 @@
 ## [应用建模](https://github.com/LanzaroteZRY/Web-Engineering-Course1513014/wiki/%E5%BA%94%E7%94%A8%E5%BB%BA%E6%A8%A1)
 
 
-***
 ## 团队成员
 
 赵融一，汤淳，景玉，张译心，任欣洁，秦亦芳，李应强，汪基安，刘卓昕
